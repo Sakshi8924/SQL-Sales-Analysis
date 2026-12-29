@@ -1,0 +1,16 @@
+order_id,customer_name,product,category,quantity,price,order_date,city
+1,Amit,Laptop,Electronics,2,45000,2026-01-05,Delhi
+2,Priya,Mobile,Electronics,3,20000,2026-01-07,Mumbai
+3,Rahul,Chair,Furniture,4,2500,2026-01-10,Lucknow
+4,Neha,Table,Furniture,2,5000,2026-01-12,Delhi
+5,Ankit,Headphones,Electronics,5,1500,2026-01-15,Varanasi
+6,Riya,Keyboard,Electronics,3,2000,2026-01-18,Mumbai
+7,Karan,Sofa,Furniture,1,25000,2026-01-20,Lucknow
+8,Sneha,Mouse,Electronics,4,800,2026-01-22,Delhi
+9,Arjun,Desk,Furniture,2,7000,2026-01-25,Varanasi
+10,Pooja,Monitor,Electronics,2,12000,2026-01-28,Mumbai
+11,Amit,Mouse,Electronics,1,800,2026-02-02,Delhi
+12,Priya,Chair,Furniture,2,2500,2026-02-05,Lucknow
+13,Rahul,Laptop,Electronics,1,45000,2026-02-08,Varanasi
+14,Neha,Table,Furniture,1,5000,2026-02-12,Mumbai
+15,Riya,Mobile,Electronics,2,20000,2026-02-15,Delhi
